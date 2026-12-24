@@ -31,3 +31,31 @@ jobs:
           path: site/dist
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify public pages and downloads over HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://fufufuwu.github.io"
+          check_file() {
+            local path="$1" expected="$2" file="$RUNNER_TEMP/portfolio-check"
+            for delay in 0 4 8 16 24; do
+              sleep "$delay"
+              if curl --fail --silent --show-error --max-time 20 "$base/$path?build=$GITHUB_SHA" -o "$file" && cmp -s "$file" "site/dist/$expected"; then
+                echo "Verified /$path"
+                return 0
+              fi
+            done
+            echo "::error::Public file /$path did not match the build"
+            return 1
+          }
+          check_file '' index.html
+          for lang in zh en; do
+            check_file "$lang/" "$lang/index.html"
+            check_file "Kaiheng-Li-$lang.pdf" "Kaiheng-Li-$lang.pdf"
+            check_file "share-$lang.png" "share-$lang.png"
+          done
+          for asset in site/dist/assets/*; do
+            check_file "${asset#site/dist/}" "${asset#site/dist/}"
+          done
+          check_file sitemap.xml sitemap.xml
+          check_file robots.txt robots.txt
