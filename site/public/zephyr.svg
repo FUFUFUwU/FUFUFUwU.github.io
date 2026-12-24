@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 412" fill="none">
+<defs>
+ <linearGradient id="a" x1=".05" y1=".6" x2="1" y2=".28">
+  <stop stop-color="#a8ecff"/><stop offset=".17" stop-color="#53b7ff"/><stop offset=".42" stop-color="#246df9"/><stop offset=".72" stop-color="#0c32b8"/><stop offset=".9" stop-color="#536ffe"/><stop offset="1" stop-color="#7ce8ff"/>
+ </linearGradient>
+ <linearGradient id="b" x1="0" y1="1" x2=".95" y2=".6">
+  <stop stop-color="#d2f5ff"/><stop offset=".22" stop-color="#0028ae"/><stop offset=".57" stop-color="#1254f7"/><stop offset=".86" stop-color="#33b5ff"/><stop offset="1" stop-color="#a0efff"/>
+ </linearGradient>
+ <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="216" y1="143" x2="298" y2="250">
+  <stop stop-color="#004fff"/><stop offset=".2" stop-color="#49bfff"/><stop offset=".39" stop-color="#a4efff"/><stop offset=".52" stop-color="#54b6ff"/><stop offset=".76" stop-color="#277bff"/><stop offset=".91" stop-color="#254adf"/><stop offset="1" stop-color="#0609ac"/>
+ </linearGradient>
+ <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="95" y1="300" x2="432" y2="72">
+  <stop stop-color="#3c66fc"/><stop offset=".15" stop-color="#ccffff"/><stop offset=".35" stop-color="#67ddff" stop-opacity=".2"/><stop offset=".6" stop-color="#706dff" stop-opacity=".28"/><stop offset=".83" stop-color="#bffbff"/><stop offset="1" stop-color="white"/>
+ </linearGradient>
+ <linearGradient id="edge" x2=".16" y2="1">
+  <stop stop-color="#3869ff"/><stop offset=".17" stop-color="#abfaff"/><stop offset=".45" stop-color="white"/><stop offset=".65" stop-color="#659fff"/><stop offset=".87" stop-color="#1394f9"/><stop offset="1" stop-color="#95ffff"/>
+ </linearGradient>
+ <linearGradient id="glass" x2=".14" y2="1">
+  <stop stop-color="#5bc9ff"/><stop offset=".27" stop-color="#fff" stop-opacity=".83"/><stop offset=".61" stop-color="#abdfff" stop-opacity=".2"/><stop offset="1" stop-color="#dcfaff"/>
+ </linearGradient>
+ <path id="upper" d="M40 150C103 36 254 67 362 38Q411 27 426 55C449 111 351 131 263 116C169 101 113 103 40 150Z"/>
+ <path id="lower" d="M79 311C64 283 136 231 239 245C337 258 413 253 482 200C405 323 284 269 153 326Q96 345 79 311Z"/>
+ <path id="center" d="M79 311C25 217 399 123 426 55C494 136 120 240 79 311Z"/>
+ <filter id="fog" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="11"/></filter>
+</defs>
+<ellipse cx="252" cy="375" rx="156" ry="9" fill="#1a6ac5" opacity=".22" filter="url(#fog)"/>
+<g transform="rotate(4 260 189)" stroke-linejoin="round">
+ <use href="#upper" transform="translate(2 10)" fill="url(#edge)" stroke="#6dabff"/>
+ <use href="#upper" fill="url(#a)" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M40 150C103 36 254 67 362 38Q411 27 426 55C363 106 146 31 40 150Z" fill="url(#glass)"/>
+ <path d="M42 148C124 53 253 104 377 48Q408 35 426 55M43 148C141 68 271 106 353 95" stroke="white" stroke-width="1.8" opacity=".77"/>
+ <path d="M48 146C179 61 259 146 371 98" stroke="#67daff" stroke-width="2"/>
+ <use href="#lower" transform="translate(2 10)" fill="url(#edge)" stroke="#5989ff"/>
+ <use href="#lower" fill="url(#b)" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M79 311C64 283 136 231 239 245C337 258 413 253 482 200C356 316 228 228 79 311Z" fill="url(#shine)" opacity=".71"/>
+ <path d="M80 312C159 273 390 295 479 204M88 322C134 354 244 272 325 285Q425 280 477 206" stroke="white" opacity=".7" stroke-width="2"/>
+ <path d="M79 311C9 215 390 118 426 55C519 133 130 264 88 323Z" fill="url(#edge)" stroke="#4e7aff"/>
+ <use href="#center" fill="url(#face)" stroke="url(#shine)" stroke-width="2"/>
+ <use href="#center" fill="url(#shine)" opacity=".51"/>
+ <path d="M79 311C59 245 442 112 426 55C399 123 25 217 79 311" fill="#d1ffff" opacity=".42"/>
+ <path d="M80 311C92 248 474 126 426 55C493 136 120 240 80 311" fill="#1843cf" opacity=".55"/>
+ <path d="M78 309C52 233 458 109 425 55M79 311C25 217 399 123 426 55" stroke="white" opacity=".84" stroke-width="1.8"/>
+ <path d="M84 314C132 243 485 134 428 59" stroke="#d9ffff" stroke-width="3"/>
+</g>
+</svg>

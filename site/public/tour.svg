@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330">
+<defs>
+ <linearGradient id="bg" x2=".85" y2="1"><stop stop-color="#fff0e2"/><stop offset="1" stop-color="#ffd6ba"/></linearGradient>
+ <linearGradient id="a" x2=".85" y2="1"><stop stop-color="#fff7dd"/><stop offset=".5" stop-color="#ffb37e"/><stop offset="1" stop-color="#f47653"/></linearGradient>
+ <linearGradient id="b"><stop stop-color="#d55237"/><stop offset=".55" stop-color="#fa8859"/><stop offset="1" stop-color="#ffc498"/></linearGradient>
+ <linearGradient id="ivory" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff1d5"/></linearGradient>
+ <filter id="s" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="10"/></filter>
+ <path id="door" d="M-48 0V-60a48 48 0 0 1 96 0V0H26V-60a26 26 0 1 0-52 0V0Z"/>
+ <g id="arch"><use href="#door" x="11" fill="url(#b)"/><use href="#door" fill="url(#a)" stroke="#fff5d1" stroke-width="2"/></g>
+</defs>
+<path fill="url(#bg)" d="M0 0H640V330H0z"/>
+<ellipse cx="320" cy="261" rx="152" ry="14" fill="#d46035" opacity=".25" filter="url(#s)"/>
+<g transform="translate(314 231)">
+ <path fill="url(#b)" d="M-162 15h324v11h-324zM-146-1h292v12h-292z"/>
+ <path fill="url(#ivory)" d="M-146 7h292l16 8h-324zM-127-9h254l19 8h-292z"/>
+ <use href="#arch" x="-85"/><use href="#arch" x="85"/>
+ <use href="#arch" transform="scale(1.37 1.61)"/>
+ <path d="M-13-89H5V-68M5-89-16-65" fill="none"/>
+ <path d="M-24-124h17l-13 24M8-115q0-9 9-9t9 9v6q0 9-9 9t-9-9Z" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M-3-174v-23l41 8-41 9" fill="#ef6746" stroke="#ef6746" stroke-width="3"/>
+</g></svg>

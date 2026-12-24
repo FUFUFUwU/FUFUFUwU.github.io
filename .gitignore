@@ -1,0 +1,13 @@
+*.docx
+*.doc
+*.log
+*.tsbuildinfo
+node_modules/
+dist/
+preview/
+.env*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/README.md

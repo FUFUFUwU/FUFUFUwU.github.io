@@ -1,0 +1,28 @@
+@page {size:A4; margin:12mm 14mm}
+@media print {
+  :root {font-size:13px; line-height:1.35; --space:14px; print-color-adjust:exact}
+  .wrap {width:100%}
+  header,footer,dialog,.hero-art,.art,.actions,.place,.circle,details:not(.publication),.bio,.stack,#about h2 {display:none}
+  .print-only {display:block; font-size:12px}
+  .hero {display:block; padding:0 0 14px}
+  h1 {font-size:32px}
+  .role {font-size:17px; margin:4px 0 7px}
+  h2,.about h3 {font-size:17px; color:var(--accent); margin:0 0 5px; padding-bottom:3px; border-bottom:1px solid var(--divider)}
+  .grid,.card,.copy,.about,.entry {background:none; border:0; padding:0; display:block}
+  .grid,.about {display:grid; grid-template-columns:1fr; gap:8px}
+  .card h3,.card .meta,.reveal {display:inline}
+  .print-only a {display:inline; min-height:0}
+  .card .reveal {width:auto; font-size:14px}
+  .card .stack {display:inline; margin:0; font-size:11px; color:var(--accent)}
+  .card .copy {line-height:1.4}
+  h3,.publication summary,strong {font-size:14px}
+  .meta,.date {font-size:12px; margin:1px 0 2px}
+  .card .meta {margin-left:12px}
+  .publication summary,.entry:not(.publication) {padding:5px 0; grid-template-columns:20% 1fr; min-height:0}
+  .publication .meta {margin:0}
+  .publication .abstract {display:none}
+  .about {grid-template-columns:1fr 1fr; gap:22px}
+  .school,dt {margin:6px 0 0}
+  .school strong {margin:1px 0}
+  .copy p,.entry p,dd,.school p {font-size:12px}
+}

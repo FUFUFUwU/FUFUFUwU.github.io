@@ -1,0 +1,24 @@
+{
+  "name": "zephyr-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build && node scripts/pages.mjs",
+    "preview": "vite preview",
+    "check": "node scripts/check.mjs",
+    "pdf": "node scripts/pdf.mjs",
+    "share": "node scripts/share.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.26",
+    "vue-i18n": "^11.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "vue-tsc": "^3.1.0"
+  }
+}
