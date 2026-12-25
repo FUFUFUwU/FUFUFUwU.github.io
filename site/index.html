@@ -1,14 +1,21 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en" data-theme="dark">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Kaiheng Li (Zephyr) · AI 产品工程与全栈开发" />
-    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
-    <title>Kaiheng Li · Zephyr — AI 产品工程与全栈开发</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <title>Kaiheng (Zephyr) Li · AI &amp; Educational Technology</title>
+    <style>html{background:#030407;color-scheme:dark}html[data-theme=light]{background:#fff;color-scheme:light}</style>
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'light')
+          document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="root"></div>
+    <noscript>Kaiheng Li · Zephyr &nbsp; <a href="/Kaiheng-Li-zh.pdf">中文简历</a> · <a href="/Kaiheng-Li-en.pdf">English CV</a></noscript>
+    <script type="module" src="/src/portfolio/app.js"></script>
   </body>
 </html>

@@ -1,0 +1,461 @@
+{
+  "brand": "Kaiheng Li",
+  "langToggle": "中文",
+  "nav": {
+    "education": "Education",
+    "experience": "Experience",
+    "projects": "Projects",
+    "publications": "Publications",
+    "skills": "Skills",
+    "summary": "About"
+  },
+  "hero": {
+    "badge": "AI & EdTech Practitioner",
+    "name": "Kaiheng (Zephyr) Li",
+    "tagline": "Educational Technology × Artificial Intelligence",
+    "description": "MSc candidate in AI & Educational Technology at The Education University of Hong Kong (graduating Jun. 2027), targeting AI product engineering and full-stack roles. Ships Vue 3 / Node.js web apps and LLM-agent workflows from prototype to cloud deployment.",
+    "stats": [
+      {
+        "value": "6+",
+        "label": "Projects Shipped"
+      },
+      {
+        "value": "AI",
+        "label": "Product Engineer"
+      },
+      {
+        "value": "Intl.",
+        "label": "Conference Presenter"
+      },
+      {
+        "value": "3.96",
+        "label": "GPA · Top 10%"
+      }
+    ],
+    "ctaPrimary": "View Experience",
+    "ctaSecondary": "Browse Projects"
+  },
+  "education": {
+    "badge": "Education",
+    "title": "Academic Background",
+    "items": [
+      {
+        "school": "The Education University of Hong Kong",
+        "degree": "MSc in Artificial Intelligence and Educational Technology",
+        "major": "AI & Educational Technology · In progress (26 Fall)",
+        "period": "Sep. 2026 – Jun. 2027",
+        "location": "Hong Kong, China",
+        "status": "Expected Jun. 2027",
+        "note": "Thesis and coursework in large models applied to teaching and learning.",
+        "highlights": []
+      },
+      {
+        "school": "Guangdong University of Education",
+        "degree": "BSc in Educational Technology",
+        "major": "College of Teacher Education · GPA 3.96 / 5.00",
+        "period": "Sep. 2022 – Jun. 2026",
+        "location": "Guangzhou, China",
+        "status": "Ranked 4 / 40 (Top 10%)",
+        "highlights": [
+          "Outstanding Student Scholarship — First-Class (2025–2026)",
+          "Outstanding Student Scholarship — Second-Class (2022–2023, 2023–2024)",
+          "Core Coursework: Python 4.56 · Static Website Design 4.09 · OOP 4.00 (out of 5.00)"
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "badge": "Experience",
+    "title": "Professional Experience",
+    "items": [
+      {
+        "company": "Native Sense (Guangdong) Info. Tech.",
+        "role": "Generative AI Product Engineer (Intern)",
+        "period": "Aug. 2025 – Jan. 2026",
+        "location": "Guangzhou, China",
+        "type": "Internship",
+        "achievements": [
+          "Built API links between the Web admin portal and the mobile App so text, images, and videos edited in the backend update directly on the App.",
+          "Used Codex to break down tasks and outline solutions, switching across Claude Code, Cursor, and Trae based on task complexity and cost/context constraints for coding, API integration, and testing.",
+          "Implemented LLM and AI-agent workflows for educational operations, automating manual training and assessment tasks and lifting team collaboration efficiency.",
+          "Deployed Chatlog to parse local WeChat messages via LLM APIs for parent-language analysis, and set up Open-AutoGLM for mobile App control and automated web trend lookup."
+        ]
+      },
+      {
+        "company": "CYBERCAMPS Education",
+        "role": "STEM Course Instructor",
+        "period": "Sep. 2023 – Feb. 2024",
+        "location": "Guangzhou, China",
+        "type": "Teaching",
+        "achievements": [
+          "Taught photography fundamentals and hands-on lab sessions, achieving 95%+ positive feedback from students and parents.",
+          "Edited the CYBERCAMPS STEM Open Day Promo and Student Competition Highlights videos for campus showcases.",
+          "Footage was highly rated by faculty and students, effectively documenting and spreading students' outstanding performance."
+        ]
+      },
+      {
+        "company": "“Sailing Knowledge” Volunteer Team, GUE",
+        "role": "Vice Captain",
+        "period": "Sep. 2022 – Mar. 2025",
+        "location": "Guangdong, China",
+        "type": "Volunteer",
+        "achievements": [
+          "Organised the monthly “Honghu Academy” training series covering campus-wide students, especially those from financially disadvantaged families, helping them master a practical technical skill.",
+          "Led annual July outreach trips to impoverished counties to promote student aid policies, supporting the goal that no student drops out due to family financial hardship."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "badge": "Selected Projects",
+    "title": "Projects & Products",
+    "subtitle": "From full-stack platforms to domain-specific agents — shipped, deployed, and recognised at provincial and national level.",
+    "items": [
+      {
+        "title": "Intelligent_Edu — Intelligent Teaching & Class Management Platform",
+        "role": "Full-Stack Developer (Independent)",
+        "period": "Jan. 2026 – May 2026",
+        "type": "Graduation Design",
+        "icon": "code",
+        "description": "Built the full-stack platform with Vue 3, Vite, and a zero-dependency Node.js HTTP proxy, with a dark-blue UI designed for teachers' daily use.",
+        "highlights": [
+          "Integrated Coze AI Bots across Teaching Support, Class Management, and Assignment Evaluation for dialogue and task automation.",
+          "Named Outstanding Graduation Design Project (College of Teacher Education), with a runnable demo.",
+          "Teachers can refine lesson plans through follow-up questions, select a classroom conflict type or upload assignments and receive streamed feedback via SSE."
+        ],
+        "tags": [
+          "Vue 3",
+          "Vite",
+          "Node.js",
+          "Coze AI",
+          "Full-Stack"
+        ],
+        "award": "Outstanding Graduation Design",
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/FUFUFUwU/Intelligent_Edu"
+          }
+        ],
+        "screens": [
+          "Overview",
+          "Teaching",
+          "Class management",
+          "Assessment"
+        ]
+      },
+      {
+        "title": "Domain-Specific Large Language Model for Autism Rehabilitation",
+        "role": "Technical Director",
+        "period": "Feb. 2025 – Oct. 2025",
+        "type": "Innovation & Entrepreneurship",
+        "icon": "brain",
+        "description": "Built the web front-end and back-end and configured a vertical AI agent for autism rehabilitation scenarios, turning a concept into a commercialised product.",
+        "highlights": [
+          "Connected the agent API for in-browser conversations with file and image uploads.",
+          "Deployed to a public cloud server and obtained a Software Copyright for the system.",
+          "Third Prize, Guangdong Provincial College Students' Innovation and Entrepreneurship Competition.",
+          "National Bronze Award, China Youth Innovation and Entrepreneurship Competition."
+        ],
+        "tags": [
+          "LLM",
+          "AI Agent",
+          "Cloud Deploy",
+          "Software Copyright"
+        ],
+        "award": "Provincial 3rd Prize · National Bronze",
+        "links": []
+      },
+      {
+        "title": "70th Anniversary AI-Powered School History Tour",
+        "role": "Technical Advisor",
+        "period": "Jun. 2024 – May 2025",
+        "type": "Interactive Exhibition",
+        "icon": "sparkles",
+        "description": "Provided technical guidance for an AI-powered interactive campus-history exhibition, keeping the live installation reliable throughout the run.",
+        "highlights": [
+          "Supported 4 project teams in debugging production issues, including multi-turn conversation memory loss and image-generation tool-calling failures.",
+          "Guided AI-agent integration and iterative fixes to keep the live exhibition running reliably for 300+ visitors."
+        ],
+        "tags": [
+          "AI Agent",
+          "Debugging",
+          "Exhibition",
+          "Mentoring"
+        ],
+        "links": []
+      },
+      {
+        "title": "National Student Aid Policy Outreach Programme",
+        "role": "Vice Captain",
+        "period": "Jul. 2024 – Aug. 2024",
+        "type": "Social Practice",
+        "icon": "users",
+        "description": "Coordinated stakeholders and resources, designed the outreach plan, and led field visits to students from financially disadvantaged households while collecting survey data.",
+        "highlights": [
+          "Team received provincial-level project approval for the national aid and student-loan policy outreach programme.",
+          "Featured in an interview and broadcast by Guangdong Broadcasting Television, widely supported across the province.",
+          "Aid applications in Pingyuan County, Meizhou rose 30% year-on-year, with a provincial written research output."
+        ],
+        "tags": [
+          "Outreach",
+          "Coordination",
+          "Provincial Project"
+        ],
+        "award": "Provincial-Level Approval",
+        "links": []
+      }
+    ]
+  },
+  "publications": {
+    "badge": "Publications & Presentations",
+    "title": "Research Output",
+    "subtitle": "First-author conference work and a sole-authored book chapter on multi-agent AI for teaching design.",
+    "items": [
+      {
+        "title": "Supporting Teachers' Interdisciplinary Professional Learning Through Multi-Agent AI: A Boundary-Crossing Case Study",
+        "venue": "Learning Innovations and Emerging Technologies Conference 2026 (LIET 2026): PD4AI | AI4PD, The Education University of Hong Kong, 28–29 Nov. 2026",
+        "role": "First Author & Presenter",
+        "period": "Nov. 2026",
+        "kind": "Conference Paper",
+        "highlights": [
+          "Received a Certificate of Presenter after the oral session at LIET 2026.",
+          "Six secondary Chinese language teachers each designed a five-lesson unit on Li Qingzhao with agents specializing in history, geography and interdisciplinary lesson design.",
+          "Interaction logs, lesson plans and interviews showed how teachers used follow-up questions, comparisons and revisions to integrate other disciplines into Chinese language lessons."
+        ]
+      },
+      {
+        "title": "Interdisciplinary Teaching Design Practice (Chapter 6)",
+        "venue": "East China Normal University Press — named among the publisher's Top Ten Books",
+        "role": "Book Chapter Author (Chapter 6, Sole Author)",
+        "period": "Jul. 2024 – Aug. 2025",
+        "kind": "Published Book",
+        "highlights": [
+          "Wrote Chapter 6 covering practical workflows for teachers to build and deploy AI agents, including a multi-agent teaching-design case study.",
+          "Delivered the complete chapter from theory review through hands-on case construction."
+        ]
+      },
+      {
+        "title": "Multi-Agent Collaboration for Interdisciplinary Teaching Design: Supporting Boundary-Crossing Learning with SillyTavern",
+        "venue": "Academic Conference on Large Models, Educational Reform and Teachers' Professional Development",
+        "role": "First Author",
+        "period": "Feb. 2025 – May 2025",
+        "kind": "Conference Paper",
+        "highlights": [
+          "Built a multi-agent teaching-design tool on SillyTavern and documented usage guidelines to reduce teachers' cross-disciplinary prep time.",
+          "Awarded a Conference Presentation Certificate; work praised by reviewers and editors for its novelty."
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "badge": "Skills & Certificates",
+    "title": "Technical Skills",
+    "subtitle": "An AI-first engineering toolkit: agent platforms, full-stack development, and hands-on deployment experience.",
+    "certTitle": "Certificates & Honours",
+    "categories": [
+      {
+        "title": "AI Coding Workflow",
+        "icon": "cpu",
+        "groups": [
+          {
+            "name": "Toolchain",
+            "items": [
+              "Codex",
+              "Claude Code",
+              "Cursor",
+              "Trae"
+            ]
+          },
+          {
+            "name": "Practice",
+            "items": [
+              "Task decomposition",
+              "AI-assisted testing",
+              "Cost/context tuning"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "AI & Agent Engineering",
+        "icon": "bot",
+        "groups": [
+          {
+            "name": "Core",
+            "items": [
+              "LLMs",
+              "AI Agents",
+              "Multi-Agent Systems",
+              "RAG"
+            ]
+          },
+          {
+            "name": "Platforms",
+            "items": [
+              "Coze",
+              "Dify",
+              "Ollama (local DeepSeek)",
+              "SillyTavern"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Edge & Mobile Agents",
+        "icon": "server",
+        "groups": [
+          {
+            "name": "Deployed",
+            "items": [
+              "Open-AutoGLM (mobile GUI, web trend lookup)",
+              "OpenClaw",
+              "Chatlog (local chat parsing)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Full-Stack & APIs",
+        "icon": "code",
+        "groups": [
+          {
+            "name": "Frontend",
+            "items": [
+              "Vue 3",
+              "Vite",
+              "HTML5",
+              "JavaScript"
+            ]
+          },
+          {
+            "name": "Backend",
+            "items": [
+              "Node.js",
+              "RESTful APIs",
+              "Server-Sent Events (SSE)",
+              "Multimodal File Upload"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Programming & Data",
+        "icon": "wrench",
+        "groups": [
+          {
+            "name": "Languages",
+            "items": [
+              "Python",
+              "JavaScript",
+              "SQL",
+              "C"
+            ]
+          },
+          {
+            "name": "Office",
+            "items": [
+              "PowerPoint",
+              "Excel",
+              "Word"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Deployment & Languages",
+        "icon": "globe",
+        "groups": [
+          {
+            "name": "Ops",
+            "items": [
+              "Cloud Deployment",
+              "Reverse Proxy",
+              "Network Tunneling",
+              "Baota Panel"
+            ]
+          },
+          {
+            "name": "Languages",
+            "items": [
+              "Cantonese (Native)",
+              "Mandarin (Native)",
+              "English (Professional Working, IELTS 6.0)"
+            ]
+          }
+        ]
+      }
+    ],
+    "certificates": [
+      {
+        "title": "Software Copyright",
+        "description": "Domain-Specific Large Language Model for Autism Rehabilitation"
+      },
+      {
+        "title": "Certificate of Presenter",
+        "description": "LIET 2026, The Education University of Hong Kong"
+      },
+      {
+        "title": "Conference Presentation Certificate",
+        "description": "Large Models, Educational Reform and Teachers' Professional Development"
+      },
+      {
+        "title": "IELTS 6.0",
+        "description": "Listening 6.0 · Reading 7.0 · Writing 6.0 · Speaking 5.0"
+      }
+    ]
+  },
+  "summary": {
+    "badge": "About Me",
+    "title": "Who I Am",
+    "paragraphs": [
+      "Educational-technology trained and AI-driven in practice. I specialise in connecting pedagogy with AIGC, building agents and workflows with modern AI tooling — several of which are already running as public web products.",
+      "Strong academic record with fast, self-directed learning: multiple Outstanding Student Scholarships and a solid base in both theory and hands-on delivery.",
+      "Broad experience inside and outside campus — internships, teaching, and community work — which means I ramp up quickly and can be trusted to carry real ownership in a small team.",
+      "Trilingual in Cantonese, Mandarin, and English; first-authored conference presenter, book chapter author, and software copyright holder."
+    ],
+    "advantagesTitle": "What I Bring",
+    "advantages": "Diverse delivery experience combined with deep focus on educational technology and artificial intelligence. Responsible and communicative, patient and detail-driven, and able to work efficiently across multiple high-pressure tasks at once.",
+    "highlights": [
+      {
+        "title": "Domain Fit",
+        "description": "Educational technology background with applied AI depth"
+      },
+      {
+        "title": "Fast Delivery",
+        "description": "Prototype to cloud deployment using AI coding workflows"
+      },
+      {
+        "title": "Collaboration",
+        "description": "Coordinates across teammates, teachers, and stakeholders"
+      },
+      {
+        "title": "Recognition",
+        "description": "Provincial and national awards plus published research"
+      }
+    ],
+    "ctaTitle": "Let's Work Together",
+    "ctaDesc": "Open to AI product engineering, full-stack, and EdTech collaboration.",
+    "ctaButton": "Get In Touch"
+  },
+  "contact": {
+    "modalTitle": "Contact",
+    "modalSubtitle": "Happy to discuss AI, EdTech, and product collaboration",
+    "emailLabel": "Email",
+    "githubLabel": "GitHub",
+    "locationLabel": "Based In",
+    "hint": "Email and GitHub links are clickable",
+    "info": {
+      "email": "sanfuu33@163.com",
+      "github": "github.com/FUFUFUwU",
+      "githubUrl": "https://github.com/FUFUFUwU",
+      "location": "Hong Kong / Guangzhou",
+      "cv": "/Kaiheng-Li-en.pdf"
+    },
+    "cv": "Download CV"
+  },
+  "footer": {
+    "tagline": "AI & Educational Technology Practitioner",
+    "rights": "© {year} Kaiheng (Zephyr) Li. All rights reserved."
+  }
+}

@@ -1,0 +1,50 @@
+import assert from 'node:assert/strict'
+import {run} from './browser.mjs'
+const errors=[]
+await run(async (browser,url)=>{
+  for(const [width,lang] of [[1440,'zh'],[390,'en'],[320,'zh'],[768,'en'],[1024,'zh'],[390,'zh'],[1440,'en']]){
+    const page=await browser.newPage({viewport:{width,height:900},reducedMotion:width===1440?'no-preference':'reduce'})
+    page.setDefaultTimeout(4200)
+    page.on('pageerror',e=>{console.error(e.message);errors.push(e.message)})
+    page.on('response',r=>{if(!r.ok() && r.status()!==304)errors.push(r.url())})
+    await page.goto(url+lang+'/')
+    await page.waitForTimeout(width===1440?1400:350)
+    console.log(width,lang,(await page.locator('body').innerText()).slice(0,104),await page.evaluate(()=>[document.body.scrollWidth,document.documentElement.scrollWidth,document.documentElement.lang,document.querySelectorAll('section').length]))
+    await page.screenshot({path:'../preview/live-'+lang+'-'+width+'.png'})
+    assert.equal(await page.locator('h1').count(),1)
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'dark')
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
+    assert.equal(await page.locator('#projects h3').count(),4)
+    assert.equal(await page.locator('#publications h3').count(),3)
+    assert.equal(await page.locator('#summary').count(),1)
+    await page.locator('.theme-btn').click()
+    await page.locator('[aria-label="Switch language"]').click()
+    const next=lang==='en'?'zh':'en'
+    await page.waitForURL('**/'+next+'/')
+    await page.reload()
+    await page.waitForSelector('.theme-btn')
+    assert.equal(await page.locator('html').getAttribute('data-theme'),'light')
+    assert.equal(await page.locator('html').getAttribute('lang'),next==='zh'?'zh-CN':'en')
+    if(await page.locator('[aria-label="Toggle menu"]').isVisible())await page.locator('[aria-label="Toggle menu"]').click()
+    await page.locator('header button:visible').filter({hasText:/^(项目|Projects)$/}).first().click()
+    await page.waitForFunction(()=>Math.abs(document.querySelector('#projects').getBoundingClientRect().top)<90)
+    for(const button of await page.locator('.screens button').all()){
+      await button.click()
+      await page.locator('.screens img').evaluate(img=>img.decode())
+    }
+    await page.locator('.screens img').scrollIntoViewIfNeeded()
+    if(width===390)await page.screenshot({path:'../preview/project-'+next+'.png'})
+    await page.locator('#summary button.btn-apple').click()
+    await page.locator('a[download]').waitFor()
+    const dl=page.waitForEvent('download')
+    await page.locator('a[download]').click()
+    assert.equal((await dl).suggestedFilename(),'Kaiheng-Li-'+next+'.pdf')
+    await page.close()
+  }
+  const home=await browser.newPage()
+  await home.goto(url)
+  await home.waitForSelector('h1',{timeout:4500})
+  assert.match(await home.locator('h1').innerText(),/Zephyr/)
+  assert.deepEqual(errors,[])
+  console.log('Verified home, language URLs, theme, sections, navigation, project images and downloads.')
+})

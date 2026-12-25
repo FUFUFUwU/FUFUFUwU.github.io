@@ -4,9 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build && node scripts/pages.mjs",
+    "build": "vite build && node scripts/publish.mjs",
     "preview": "vite preview",
-    "check": "node scripts/check.mjs",
+    "check": "node scripts/verify.mjs",
     "pdf": "node scripts/pdf.mjs",
     "share": "node scripts/share.mjs"
   },
